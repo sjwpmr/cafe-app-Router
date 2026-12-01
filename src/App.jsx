@@ -6,7 +6,7 @@ import DonePage from './pages/DonePage'
 import NotFound from './pages/NotFound'
 import DetailPage from './pages/DetailPage'
 import CartPage from './pages/CartPage'
-import Layout from './components/layout'
+import Layout from './components/Layout'
 import { useState } from 'react'
 function App() {
   const [cart, setCart] = useState([])
